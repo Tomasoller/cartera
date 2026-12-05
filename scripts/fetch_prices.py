@@ -8,7 +8,7 @@ UA = {"User-Agent": "Mozilla/5.0"}
 
 
 def quote(sym):
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=5d&interval=1d"
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1d&interval=1d"
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
         meta = json.load(r)["chart"]["result"][0]["meta"]
     return meta["regularMarketPrice"], meta.get("currency", "EUR"), meta.get("chartPreviousClose")
