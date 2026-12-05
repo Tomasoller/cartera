@@ -1,0 +1,18 @@
+name: Precios
+on:
+  schedule:
+    - cron: "*/15 7-21 * * 1-5"   # cada 15 min en horario de bolsa europea/EE. UU. (UTC)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch_prices.py
+      - run: |
+          git config user.name "precios-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add prices.json history.json
+          git diff --cached --quiet || (git commit -m "Precios $(date -u +%H:%M)" && git push)

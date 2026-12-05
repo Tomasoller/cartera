@@ -1,0 +1,67 @@
+{
+ "sp500": {
+  "isin": "IE00B5BMR087",
+  "yahoo": [
+   "SXR8.DE"
+  ]
+ },
+ "apple": {
+  "isin": "US0378331005",
+  "yahoo": [
+   "APC.DE",
+   "AAPL"
+  ]
+ },
+ "microsoft": {
+  "isin": "US5949181045",
+  "yahoo": [
+   "MSF.DE",
+   "MSFT"
+  ]
+ },
+ "nvidia": {
+  "isin": "US67066G1040",
+  "yahoo": [
+   "NVD.DE",
+   "NVDA"
+  ]
+ },
+ "repsol": {
+  "isin": "ES0173516115",
+  "yahoo": [
+   "REP.MC"
+  ]
+ },
+ "comstock": {
+  "isin": "US2057504092",
+  "yahoo": [
+   "LODE"
+  ]
+ },
+ "gold3x": {
+  "isin": "IE00B8HGT870",
+  "yahoo": [
+   "PCFP.DE",
+   "3GOL.MI"
+  ]
+ },
+ "silver3x": {
+  "isin": "XS3306516876",
+  "yahoo": [
+   "PCFH.DE",
+   "3SIL.MI"
+  ]
+ },
+ "bitcoin": {
+  "isin": null,
+  "yahoo": [
+   "BTC-EUR"
+  ]
+ },
+ "xrp": {
+  "isin": null,
+  "yahoo": [
+   "XRP-EUR"
+  ]
+ }
+}
