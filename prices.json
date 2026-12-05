@@ -1,1 +1,65 @@
-{"updated":null,"prices":{}}
+{
+ "updated": "2026-12-05T23:48:22+00:00",
+ "prices": {
+  "sp500": {
+   "eur": 730.32,
+   "prev": 719.18,
+   "symbol": "SXR8.DE",
+   "isin": "IE00B5BMR087"
+  },
+  "apple": {
+   "eur": 320.25,
+   "prev": 326.95,
+   "symbol": "APC.DE",
+   "isin": "US0378331005"
+  },
+  "microsoft": {
+   "eur": 418.0,
+   "prev": 449.4,
+   "symbol": "MSF.DE",
+   "isin": "US5949181045"
+  },
+  "nvidia": {
+   "eur": 127.9,
+   "prev": 136.32,
+   "symbol": "NVD.DE",
+   "isin": "US67066G1040"
+  },
+  "repsol": {
+   "eur": 28.77,
+   "prev": 28.53,
+   "symbol": "REP.MC",
+   "isin": "ES0173516115"
+  },
+  "comstock": {
+   "eur": 1.2373,
+   "prev": 1.3112,
+   "symbol": "LODE",
+   "isin": "US2057504092"
+  },
+  "gold3x": {
+   "eur": 82.2,
+   "prev": 74.08,
+   "symbol": "3GOL.MI",
+   "isin": "IE00B8HGT870"
+  },
+  "silver3x": {
+   "eur": 2.2405,
+   "prev": 1.913,
+   "symbol": "3SIL.MI",
+   "isin": "XS3306516876"
+  },
+  "bitcoin": {
+   "eur": 39814.17,
+   "prev": 54912.074,
+   "symbol": "BTC-EUR",
+   "isin": null
+  },
+  "xrp": {
+   "eur": 0.6802,
+   "prev": 0.8717,
+   "symbol": "XRP-EUR",
+   "isin": null
+  }
+ }
+}
