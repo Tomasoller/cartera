@@ -68,6 +68,9 @@ body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-i
 .tags span{display:inline-block;font-size:12px;border:1px solid var(--line);padding:1px 7px;margin:4px 4px 0 0}.tl a{font-size:14px;color:inherit}
 .evsel{min-height:3em;margin:10px 0 6px;max-width:68ch}
 </style></head><body>
+<section class="band hide" id="onb"><h2>Carga tu cartera</h2>
+<p class="sub">Mantén pulsado el enlace largo que te pasé, elige «Copiar» y pégalo aquí. Solo hace falta una vez en cada dispositivo, y otra vez dentro de la app instalada en la pantalla de inicio.</p>
+<form id="cf"><label>Enlace o copia de seguridad<textarea id="cc" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="https://tomasoller.github.io/cartera/#i=…" required></textarea></label><button class="pri" id="cb">Cargar</button></form></section>
 <section class="band">
 <h1 id="ttl">Mi cartera</h1>
 <p class="sub"><span class="live off" id="lv">Sin precios todavía</span></p>
@@ -260,6 +263,12 @@ $('qf').addEventListener('submit',e=>{e.preventDefault();const v=parseFloat($('q
 $('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(JSON.stringify(D));say('Copia de seguridad copiada.')}catch(e){$('imt').classList.remove('hide');$('imt').value=JSON.stringify(D);say('Copia el texto del recuadro.')}});
 $('imb').addEventListener('click',()=>{const t=$('imt');if(t.classList.contains('hide')||!t.value){t.classList.remove('hide');t.value='';t.focus();say('Pega la copia y vuelve a pulsar Restaurar.');return}
   try{const n=JSON.parse(t.value);if(!Array.isArray(n.pos))throw 0;D=n;save();t.classList.add('hide');say('Copia restaurada.');draw()}catch(e){say('Esa copia no es válida.')}});
+
+function parseImport(t){t=t.trim();const k=t.indexOf('#i=');if(k>=0)return JSON.parse(decodeURIComponent(escape(atob(t.slice(k+3).replace(/\s/g,'')))));return JSON.parse(t)}
+$('cf').addEventListener('submit',async e=>{e.preventDefault();const b=$('cb');
+  try{const n=parseImport($('cc').value);if(!Array.isArray(n.pos))throw 0;D=n;save();$('onb').classList.add('hide');say('Cartera cargada.');drawPlans();await refresh()}
+  catch(err){b.textContent='No lo reconozco: copia el enlace entero';setTimeout(()=>b.textContent='Cargar',3000)}});
+if(!D.pos||!D.pos.length)$('onb').classList.remove('hide');
 drawPlans();draw();refresh();setInterval(()=>{if(!document.hidden)refresh()},60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
