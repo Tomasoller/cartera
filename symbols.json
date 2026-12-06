@@ -1,67 +1,382 @@
 {
  "sp500": {
-  "isin": "IE00B5BMR087",
+  "name": "iShares Core S&P 500 (Acc)",
+  "kind": "ETF",
   "yahoo": [
    "SXR8.DE"
+  ],
+  "isin": "IE00B5BMR087"
+ },
+ "msci-world": {
+  "name": "iShares Core MSCI World (Acc)",
+  "kind": "ETF",
+  "yahoo": [
+   "EUNL.DE"
   ]
  },
- "apple": {
-  "isin": "US0378331005",
+ "all-world": {
+  "name": "Vanguard FTSE All-World (Acc)",
+  "kind": "ETF",
   "yahoo": [
-   "APC.DE",
-   "AAPL"
+   "VWCE.DE"
   ]
  },
- "microsoft": {
-  "isin": "US5949181045",
+ "xtrackers-world": {
+  "name": "Xtrackers MSCI World 1C",
+  "kind": "ETF",
   "yahoo": [
-   "MSF.DE",
-   "MSFT"
+   "XDWD.DE"
   ]
  },
- "nvidia": {
-  "isin": "US67066G1040",
+ "nasdaq100": {
+  "name": "iShares Nasdaq 100 (Acc)",
+  "kind": "ETF",
   "yahoo": [
-   "NVD.DE",
-   "NVDA"
+   "SXRV.DE"
   ]
  },
- "repsol": {
-  "isin": "ES0173516115",
+ "em-imi": {
+  "name": "iShares Core MSCI EM IMI (Acc)",
+  "kind": "ETF",
   "yahoo": [
-   "REP.MC"
+   "IS3N.DE"
   ]
  },
- "comstock": {
-  "isin": "US2057504092",
+ "stoxx600": {
+  "name": "iShares STOXX Europe 600",
+  "kind": "ETF",
   "yahoo": [
-   "LODE"
+   "EXSA.DE"
+  ]
+ },
+ "eurostoxx50": {
+  "name": "iShares Core EURO STOXX 50 (Acc)",
+  "kind": "ETF",
+  "yahoo": [
+   "SXRT.DE"
+  ]
+ },
+ "vanguard-sp500": {
+  "name": "Vanguard S&P 500 (Dist)",
+  "kind": "ETF",
+  "yahoo": [
+   "VUSA.DE"
+  ]
+ },
+ "xetra-gold": {
+  "name": "Xetra-Gold (oro físico)",
+  "kind": "ETC",
+  "yahoo": [
+   "4GLD.DE"
   ]
  },
  "gold3x": {
-  "isin": "IE00B8HGT870",
+  "name": "WisdomTree Gold 3x Daily Leveraged",
+  "kind": "ETC apalancado",
   "yahoo": [
    "PCFP.DE",
    "3GOL.MI"
-  ]
+  ],
+  "isin": "IE00B8HGT870"
  },
  "silver3x": {
-  "isin": "XS3306516876",
+  "name": "WisdomTree Silver 3x Daily Leveraged",
+  "kind": "ETC apalancado",
   "yahoo": [
    "PCFH.DE",
    "3SIL.MI"
+  ],
+  "isin": "XS3306516876"
+ },
+ "apple": {
+  "name": "Apple",
+  "kind": "Acción",
+  "yahoo": [
+   "APC.DE",
+   "AAPL"
+  ],
+  "isin": "US0378331005"
+ },
+ "microsoft": {
+  "name": "Microsoft",
+  "kind": "Acción",
+  "yahoo": [
+   "MSF.DE",
+   "MSFT"
+  ],
+  "isin": "US5949181045"
+ },
+ "nvidia": {
+  "name": "NVIDIA",
+  "kind": "Acción",
+  "yahoo": [
+   "NVD.DE",
+   "NVDA"
+  ],
+  "isin": "US67066G1040"
+ },
+ "amazon": {
+  "name": "Amazon",
+  "kind": "Acción",
+  "yahoo": [
+   "AMZ.DE",
+   "AMZN"
+  ]
+ },
+ "alphabet": {
+  "name": "Alphabet (Google)",
+  "kind": "Acción",
+  "yahoo": [
+   "ABEA.DE",
+   "GOOGL"
+  ]
+ },
+ "meta": {
+  "name": "Meta Platforms",
+  "kind": "Acción",
+  "yahoo": [
+   "FB2A.DE",
+   "META"
+  ]
+ },
+ "tesla": {
+  "name": "Tesla",
+  "kind": "Acción",
+  "yahoo": [
+   "TL0.DE",
+   "TSLA"
+  ]
+ },
+ "berkshire": {
+  "name": "Berkshire Hathaway B",
+  "kind": "Acción",
+  "yahoo": [
+   "BRK-B"
+  ]
+ },
+ "jpmorgan": {
+  "name": "JPMorgan Chase",
+  "kind": "Acción",
+  "yahoo": [
+   "JPM"
+  ]
+ },
+ "visa": {
+  "name": "Visa",
+  "kind": "Acción",
+  "yahoo": [
+   "V"
+  ]
+ },
+ "cocacola": {
+  "name": "Coca-Cola",
+  "kind": "Acción",
+  "yahoo": [
+   "KO"
+  ]
+ },
+ "mcdonalds": {
+  "name": "McDonald's",
+  "kind": "Acción",
+  "yahoo": [
+   "MCD"
+  ]
+ },
+ "netflix": {
+  "name": "Netflix",
+  "kind": "Acción",
+  "yahoo": [
+   "NFLX"
+  ]
+ },
+ "amd": {
+  "name": "AMD",
+  "kind": "Acción",
+  "yahoo": [
+   "AMD"
+  ]
+ },
+ "broadcom": {
+  "name": "Broadcom",
+  "kind": "Acción",
+  "yahoo": [
+   "AVGO"
+  ]
+ },
+ "palantir": {
+  "name": "Palantir",
+  "kind": "Acción",
+  "yahoo": [
+   "PLTR"
+  ]
+ },
+ "comstock": {
+  "name": "Comstock Inc",
+  "kind": "Acción",
+  "yahoo": [
+   "LODE"
+  ],
+  "isin": "US2057504092"
+ },
+ "repsol": {
+  "name": "Repsol",
+  "kind": "Acción",
+  "yahoo": [
+   "REP.MC"
+  ],
+  "isin": "ES0173516115"
+ },
+ "santander": {
+  "name": "Banco Santander",
+  "kind": "Acción",
+  "yahoo": [
+   "SAN.MC"
+  ]
+ },
+ "bbva": {
+  "name": "BBVA",
+  "kind": "Acción",
+  "yahoo": [
+   "BBVA.MC"
+  ]
+ },
+ "iberdrola": {
+  "name": "Iberdrola",
+  "kind": "Acción",
+  "yahoo": [
+   "IBE.MC"
+  ]
+ },
+ "inditex": {
+  "name": "Inditex",
+  "kind": "Acción",
+  "yahoo": [
+   "ITX.MC"
+  ]
+ },
+ "telefonica": {
+  "name": "Telefónica",
+  "kind": "Acción",
+  "yahoo": [
+   "TEF.MC"
+  ]
+ },
+ "caixabank": {
+  "name": "CaixaBank",
+  "kind": "Acción",
+  "yahoo": [
+   "CABK.MC"
+  ]
+ },
+ "aena": {
+  "name": "Aena",
+  "kind": "Acción",
+  "yahoo": [
+   "AENA.MC"
+  ]
+ },
+ "asml": {
+  "name": "ASML",
+  "kind": "Acción",
+  "yahoo": [
+   "ASML.AS"
+  ]
+ },
+ "sap": {
+  "name": "SAP",
+  "kind": "Acción",
+  "yahoo": [
+   "SAP.DE"
+  ]
+ },
+ "siemens": {
+  "name": "Siemens",
+  "kind": "Acción",
+  "yahoo": [
+   "SIE.DE"
+  ]
+ },
+ "allianz": {
+  "name": "Allianz",
+  "kind": "Acción",
+  "yahoo": [
+   "ALV.DE"
+  ]
+ },
+ "rheinmetall": {
+  "name": "Rheinmetall",
+  "kind": "Acción",
+  "yahoo": [
+   "RHM.DE"
+  ]
+ },
+ "airbus": {
+  "name": "Airbus",
+  "kind": "Acción",
+  "yahoo": [
+   "AIR.PA"
+  ]
+ },
+ "lvmh": {
+  "name": "LVMH",
+  "kind": "Acción",
+  "yahoo": [
+   "MC.PA"
+  ]
+ },
+ "novo": {
+  "name": "Novo Nordisk",
+  "kind": "Acción",
+  "yahoo": [
+   "NOVO-B.CO"
   ]
  },
  "bitcoin": {
-  "isin": null,
+  "name": "Bitcoin",
+  "kind": "Cripto",
   "yahoo": [
    "BTC-EUR"
-  ]
+  ],
+  "cg": "bitcoin"
+ },
+ "ethereum": {
+  "name": "Ethereum",
+  "kind": "Cripto",
+  "yahoo": [
+   "ETH-EUR"
+  ],
+  "cg": "ethereum"
  },
  "xrp": {
-  "isin": null,
+  "name": "XRP",
+  "kind": "Cripto",
   "yahoo": [
    "XRP-EUR"
-  ]
+  ],
+  "cg": "ripple"
+ },
+ "solana": {
+  "name": "Solana",
+  "kind": "Cripto",
+  "yahoo": [
+   "SOL-EUR"
+  ],
+  "cg": "solana"
+ },
+ "cardano": {
+  "name": "Cardano",
+  "kind": "Cripto",
+  "yahoo": [
+   "ADA-EUR"
+  ],
+  "cg": "cardano"
+ },
+ "dogecoin": {
+  "name": "Dogecoin",
+  "kind": "Cripto",
+  "yahoo": [
+   "DOGE-EUR"
+  ],
+  "cg": "dogecoin"
  }
 }

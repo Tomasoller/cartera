@@ -1,5 +1,5 @@
 """Descarga precios de Yahoo Finance y los guarda en prices.json (en EUR)."""
-import json, urllib.request, datetime, pathlib
+import json, urllib.request, datetime, pathlib, time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # {"id": {"isin": ..., "yahoo": [símbolos por orden de preferencia]}}
@@ -8,6 +8,7 @@ UA = {"User-Agent": "Mozilla/5.0"}
 
 
 def quote(sym):
+    time.sleep(0.3)
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1d&interval=1d"
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
         meta = json.load(r)["chart"]["result"][0]["meta"]
@@ -40,7 +41,7 @@ for pid, cfg in symbols.items():
             cur = "GBP" if cur == "GBp" else cur
             r = to_eur(cur) * k
             out["prices"][pid] = {"eur": round(price * r, 4), "prev": round(prev * r, 4) if prev else None,
-                                  "symbol": sym, "isin": cfg["isin"]}
+                                  "symbol": sym, "isin": cfg.get("isin")}
             done = True
             break
         except Exception as e:
@@ -54,6 +55,7 @@ print(json.dumps(out, indent=1))
 
 # ---- Histórico diario (una vez al día): history.json ----
 def hist(sym):
+    time.sleep(0.3)
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=2y&interval=1d"
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
         res = json.load(r)["chart"]["result"][0]
