@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:41:27+00:00",
+ "updated": "2026-12-17T18:12:20+00:00",
  "prices": {
   "sp500": {
    "eur": 722.78,
@@ -116,61 +116,61 @@
    "isin": null
   },
   "berkshire": {
-   "eur": 524.559,
+   "eur": 525.8077,
    "prev": 520.9239,
    "symbol": "BRK-B",
    "isin": null
   },
   "jpmorgan": {
-   "eur": 280.5413,
+   "eur": 280.8399,
    "prev": 272.5245,
    "symbol": "JPM",
    "isin": null
   },
   "visa": {
-   "eur": 394.6337,
+   "eur": 394.3724,
    "prev": 391.0033,
    "symbol": "V",
    "isin": null
   },
   "cocacola": {
-   "eur": 86.7009,
+   "eur": 86.6076,
    "prev": 86.9249,
    "symbol": "KO",
    "isin": null
   },
   "mcdonalds": {
-   "eur": 260.406,
+   "eur": 260.0793,
    "prev": 260.3826,
    "symbol": "MCD",
    "isin": null
   },
   "netflix": {
-   "eur": 55.9916,
+   "eur": 56.3089,
    "prev": 55.623,
    "symbol": "NFLX",
    "isin": null
   },
   "amd": {
-   "eur": 463.9757,
+   "eur": 465.9543,
    "prev": 424.1251,
    "symbol": "AMD",
    "isin": null
   },
   "broadcom": {
-   "eur": 357.5362,
+   "eur": 358.9127,
    "prev": 336.6122,
    "symbol": "AVGO",
    "isin": null
   },
   "palantir": {
-   "eur": 179.678,
+   "eur": 180.1027,
    "prev": 170.7513,
    "symbol": "PLTR",
    "isin": null
   },
   "comstock": {
-   "eur": 1.0499,
+   "eur": 1.0406,
    "prev": 0.9986,
    "symbol": "LODE",
    "isin": "US2057504092"
@@ -266,37 +266,37 @@
    "isin": null
   },
   "novo": {
-   "eur": 37.3502,
-   "prev": 37.1896,
+   "eur": 37.3482,
+   "prev": 37.1877,
    "symbol": "NOVO-B.CO",
    "isin": null
   },
   "bitcoin": {
-   "eur": 43097.44,
+   "eur": 43316.39,
    "prev": 41214.32,
    "symbol": "BTC-EUR",
    "isin": null
   },
   "ethereum": {
-   "eur": 1392.84,
+   "eur": 1391.38,
    "prev": 1273.1974,
    "symbol": "ETH-EUR",
    "isin": null
   },
   "xrp": {
-   "eur": 0.725,
+   "eur": 0.726,
    "prev": 0.687,
    "symbol": "XRP-EUR",
    "isin": null
   },
   "solana": {
-   "eur": 54.3,
+   "eur": 54.52,
    "prev": 50.7467,
    "symbol": "SOL-EUR",
    "isin": null
   },
   "cardano": {
-   "eur": 0.1216,
+   "eur": 0.1214,
    "prev": 0.1128,
    "symbol": "ADA-EUR",
    "isin": null
