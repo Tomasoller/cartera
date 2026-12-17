@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:11:00+00:00",
+ "updated": "2026-12-17T20:45:27+00:00",
  "prices": {
   "sp500": {
    "eur": 722.78,
@@ -116,62 +116,62 @@
    "isin": null
   },
   "berkshire": {
-   "eur": 526.1554,
-   "prev": 520.0988,
+   "eur": 525.8317,
+   "prev": 520.1472,
    "symbol": "BRK-B",
    "isin": null
   },
   "jpmorgan": {
-   "eur": 279.7969,
-   "prev": 272.0928,
+   "eur": 279.7736,
+   "prev": 272.1182,
    "symbol": "JPM",
    "isin": null
   },
   "visa": {
-   "eur": 394.1577,
-   "prev": 390.3839,
+   "eur": 395.1263,
+   "prev": 390.4203,
    "symbol": "V",
    "isin": null
   },
   "cocacola": {
-   "eur": 86.4993,
-   "prev": 86.7872,
+   "eur": 86.6229,
+   "prev": 86.7953,
    "symbol": "KO",
    "isin": null
   },
   "mcdonalds": {
-   "eur": 260.0168,
-   "prev": 259.9702,
+   "eur": 260.493,
+   "prev": 259.9944,
    "symbol": "MCD",
    "isin": null
   },
   "netflix": {
-   "eur": 56.3408,
-   "prev": 55.5348,
+   "eur": 56.2063,
+   "prev": 55.54,
    "symbol": "NFLX",
    "isin": null
   },
   "amd": {
-   "eur": 468.7756,
-   "prev": 423.4532,
+   "eur": 467.2258,
+   "prev": 423.4927,
    "symbol": "AMD",
    "isin": null
   },
   "broadcom": {
-   "eur": 360.7855,
-   "prev": 336.079,
+   "eur": 358.9041,
+   "prev": 336.1103,
    "symbol": "AVGO",
    "isin": null
   },
   "palantir": {
-   "eur": 182.1049,
-   "prev": 170.4808,
+   "eur": 182.1172,
+   "prev": 170.4967,
    "symbol": "PLTR",
    "isin": null
   },
   "comstock": {
-   "eur": 1.0203,
-   "prev": 0.997,
+   "eur": 1.0157,
+   "prev": 0.9971,
    "symbol": "LODE",
    "isin": "US2057504092"
   },
@@ -266,43 +266,43 @@
    "isin": null
   },
   "novo": {
-   "eur": 37.3477,
-   "prev": 37.1872,
+   "eur": 37.3502,
+   "prev": 37.1896,
    "symbol": "NOVO-B.CO",
    "isin": null
   },
   "bitcoin": {
-   "eur": 42704.56,
+   "eur": 42951.99,
    "prev": 41214.32,
    "symbol": "BTC-EUR",
    "isin": null
   },
   "ethereum": {
-   "eur": 1388.91,
+   "eur": 1387.17,
    "prev": 1273.1974,
    "symbol": "ETH-EUR",
    "isin": null
   },
   "xrp": {
-   "eur": 0.729,
+   "eur": 0.7341,
    "prev": 0.687,
    "symbol": "XRP-EUR",
    "isin": null
   },
   "solana": {
-   "eur": 53.9,
+   "eur": 53.97,
    "prev": 50.7467,
    "symbol": "SOL-EUR",
    "isin": null
   },
   "cardano": {
-   "eur": 0.1211,
+   "eur": 0.1213,
    "prev": 0.1128,
    "symbol": "ADA-EUR",
    "isin": null
   },
   "dogecoin": {
-   "eur": 0.0441,
+   "eur": 0.044,
    "prev": 0.0413,
    "symbol": "DOGE-EUR",
    "isin": null
