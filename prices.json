@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:15:59+00:00",
+ "updated": "2026-12-18T20:00:03+00:00",
  "prices": {
   "sp500": {
    "eur": 738.6,
@@ -116,61 +116,61 @@
    "isin": null
   },
   "berkshire": {
-   "eur": 536.0157,
+   "eur": 538.5337,
    "prev": 530.1956,
    "symbol": "BRK-B",
    "isin": null
   },
   "jpmorgan": {
-   "eur": 285.2999,
+   "eur": 285.6601,
    "prev": 281.557,
    "symbol": "JPM",
    "isin": null
   },
   "visa": {
-   "eur": 401.5439,
+   "eur": 401.8246,
    "prev": 396.4068,
    "symbol": "V",
    "isin": null
   },
   "cocacola": {
-   "eur": 87.3632,
+   "eur": 87.3257,
    "prev": 86.8251,
    "symbol": "KO",
    "isin": null
   },
   "mcdonalds": {
-   "eur": 264.8966,
+   "eur": 265.1539,
    "prev": 261.7011,
    "symbol": "MCD",
    "isin": null
   },
   "netflix": {
-   "eur": 57.8507,
+   "eur": 57.7655,
    "prev": 56.5921,
    "symbol": "NFLX",
    "isin": null
   },
   "amd": {
-   "eur": 480.874,
+   "eur": 480.7991,
    "prev": 474.5766,
    "symbol": "AMD",
    "isin": null
   },
   "broadcom": {
-   "eur": 365.7949,
+   "eur": 365.3972,
    "prev": 364.0404,
    "symbol": "AVGO",
    "isin": null
   },
   "palantir": {
-   "eur": 191.0826,
+   "eur": 190.8019,
    "prev": 182.2775,
    "symbol": "PLTR",
    "isin": null
   },
   "comstock": {
-   "eur": 1.0527,
+   "eur": 1.0255,
    "prev": 0.9919,
    "symbol": "LODE",
    "isin": "US2057504092"
@@ -272,25 +272,25 @@
    "isin": null
   },
   "bitcoin": {
-   "eur": 42826.34,
+   "eur": 42812.88,
    "prev": 41722.816,
    "symbol": "BTC-EUR",
    "isin": null
   },
   "ethereum": {
-   "eur": 1400.93,
+   "eur": 1402.73,
    "prev": 1337.4838,
    "symbol": "ETH-EUR",
    "isin": null
   },
   "xrp": {
-   "eur": 0.7206,
+   "eur": 0.7218,
    "prev": 0.7093,
    "symbol": "XRP-EUR",
    "isin": null
   },
   "solana": {
-   "eur": 54.2,
+   "eur": 53.94,
    "prev": 52.1809,
    "symbol": "SOL-EUR",
    "isin": null
@@ -302,7 +302,7 @@
    "isin": null
   },
   "dogecoin": {
-   "eur": 0.0446,
+   "eur": 0.0445,
    "prev": 0.0425,
    "symbol": "DOGE-EUR",
    "isin": null
