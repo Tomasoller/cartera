@@ -1,98 +1,98 @@
 {
- "updated": "2026-12-18T11:25:12+00:00",
+ "updated": "2026-12-18T12:00:07+00:00",
  "prices": {
   "sp500": {
-   "eur": 724.04,
+   "eur": 724.64,
    "prev": 722.78,
    "symbol": "SXR8.DE",
    "isin": "IE00B5BMR087"
   },
   "msci-world": {
-   "eur": 127.975,
+   "eur": 128.085,
    "prev": 127.705,
    "symbol": "EUNL.DE",
    "isin": null
   },
   "all-world": {
-   "eur": 166.54,
+   "eur": 166.7,
    "prev": 166.46,
    "symbol": "VWCE.DE",
    "isin": null
   },
   "xtrackers-world": {
-   "eur": 140.0,
+   "eur": 140.19,
    "prev": 139.75,
    "symbol": "XDWD.DE",
    "isin": null
   },
   "nasdaq100": {
-   "eur": 1461.4,
+   "eur": 1463.0,
    "prev": 1461.2,
    "symbol": "SXRV.DE",
    "isin": null
   },
   "em-imi": {
-   "eur": 44.11,
+   "eur": 44.194,
    "prev": 44.679,
    "symbol": "IS3N.DE",
    "isin": null
   },
   "stoxx600": {
-   "eur": 63.32,
+   "eur": 63.42,
    "prev": 63.05,
    "symbol": "EXSA.DE",
    "isin": null
   },
   "eurostoxx50": {
-   "eur": 238.1,
+   "eur": 238.6,
    "prev": 237.05,
    "symbol": "SXRT.DE",
    "isin": null
   },
   "vanguard-sp500": {
-   "eur": 126.845,
+   "eur": 126.93,
    "prev": 126.615,
    "symbol": "VUSA.DE",
    "isin": null
   },
   "xetra-gold": {
-   "eur": 109.62,
+   "eur": 109.53,
    "prev": 110.4,
    "symbol": "4GLD.DE",
    "isin": null
   },
   "gold3x": {
-   "eur": 76.02,
+   "eur": 75.69,
    "prev": 77.58,
    "symbol": "3GOL.MI",
    "isin": "IE00B8HGT870"
   },
   "silver3x": {
-   "eur": 1.782,
+   "eur": 1.778,
    "prev": 1.85,
    "symbol": "3SIL.MI",
    "isin": "XS3306516876"
   },
   "apple": {
-   "eur": 307.55,
+   "eur": 308.4,
    "prev": 307.0,
    "symbol": "APC.DE",
    "isin": "US0378331005"
   },
   "microsoft": {
-   "eur": 413.8,
+   "eur": 414.2,
    "prev": 411.6,
    "symbol": "MSF.DE",
    "isin": "US5949181045"
   },
   "nvidia": {
-   "eur": 126.5,
+   "eur": 127.02,
    "prev": 126.22,
    "symbol": "NVD.DE",
    "isin": "US67066G1040"
   },
   "amazon": {
-   "eur": 242.95,
+   "eur": 242.7,
    "prev": 241.1,
    "symbol": "AMZ.DE",
    "isin": null
@@ -104,13 +104,13 @@
    "isin": null
   },
   "meta": {
-   "eur": 656.8,
+   "eur": 657.8,
    "prev": 657.7,
    "symbol": "FB2A.DE",
    "isin": null
   },
   "tesla": {
-   "eur": 348.65,
+   "eur": 348.7,
    "prev": 352.3,
    "symbol": "TL0.DE",
    "isin": null
@@ -176,31 +176,31 @@
    "isin": "US2057504092"
   },
   "repsol": {
-   "eur": 27.02,
+   "eur": 27.16,
    "prev": 26.82,
    "symbol": "REP.MC",
    "isin": "ES0173516115"
   },
   "santander": {
-   "eur": 10.188,
+   "eur": 10.216,
    "prev": 10.17,
    "symbol": "SAN.MC",
    "isin": null
   },
   "bbva": {
-   "eur": 20.84,
+   "eur": 20.88,
    "prev": 20.74,
    "symbol": "BBVA.MC",
    "isin": null
   },
   "iberdrola": {
-   "eur": 23.35,
+   "eur": 23.41,
    "prev": 23.3,
    "symbol": "IBE.MC",
    "isin": null
   },
   "inditex": {
-   "eur": 58.6,
+   "eur": 58.74,
    "prev": 58.24,
    "symbol": "ITX.MC",
    "isin": null
@@ -212,91 +212,91 @@
    "isin": null
   },
   "caixabank": {
-   "eur": 10.41,
+   "eur": 10.435,
    "prev": 10.395,
    "symbol": "CABK.MC",
    "isin": null
   },
   "aena": {
-   "eur": 28.08,
+   "eur": 28.14,
    "prev": 27.68,
    "symbol": "AENA.MC",
    "isin": null
   },
   "asml": {
-   "eur": 1301.8,
+   "eur": 1306.4,
    "prev": 1299.0,
    "symbol": "ASML.AS",
    "isin": null
   },
   "sap": {
-   "eur": 185.6,
+   "eur": 185.52,
    "prev": 183.34,
    "symbol": "SAP.DE",
    "isin": null
   },
   "siemens": {
-   "eur": 255.15,
+   "eur": 255.6,
    "prev": 254.65,
    "symbol": "SIE.DE",
    "isin": null
   },
   "allianz": {
-   "eur": 457.8,
+   "eur": 458.9,
    "prev": 454.0,
    "symbol": "ALV.DE",
    "isin": null
   },
   "rheinmetall": {
-   "eur": 783.5,
+   "eur": 778.5,
    "prev": 787.3,
    "symbol": "RHM.DE",
    "isin": null
   },
   "airbus": {
-   "eur": 197.34,
+   "eur": 197.32,
    "prev": 196.82,
    "symbol": "AIR.PA",
    "isin": null
   },
   "lvmh": {
-   "eur": 365.95,
+   "eur": 366.0,
    "prev": 362.95,
    "symbol": "MC.PA",
    "isin": null
   },
   "novo": {
-   "eur": 37.7032,
-   "prev": 37.3487,
+   "eur": 37.8575,
+   "prev": 37.3492,
    "symbol": "NOVO-B.CO",
    "isin": null
   },
   "bitcoin": {
-   "eur": 41500.0,
+   "eur": 41513.17,
    "prev": 41722.816,
    "symbol": "BTC-EUR",
    "isin": null
   },
   "ethereum": {
-   "eur": 1343.21,
+   "eur": 1342.43,
    "prev": 1337.4838,
    "symbol": "ETH-EUR",
    "isin": null
   },
   "xrp": {
-   "eur": 0.7087,
+   "eur": 0.7088,
    "prev": 0.7093,
    "symbol": "XRP-EUR",
    "isin": null
   },
   "solana": {
-   "eur": 51.61,
+   "eur": 51.58,
    "prev": 52.1809,
    "symbol": "SOL-EUR",
    "isin": null
   },
   "cardano": {
-   "eur": 0.1183,
+   "eur": 0.118,
    "prev": 0.1183,
    "symbol": "ADA-EUR",
    "isin": null
