@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:21:39+00:00",
+ "updated": "2026-12-23T19:21:50+00:00",
  "prices": {
   "sp500": {
    "eur": 742.7,
@@ -116,31 +116,31 @@
    "isin": null
   },
   "berkshire": {
-   "eur": 549.4709,
+   "eur": 549.4671,
    "prev": 547.0781,
    "symbol": "BRK-B",
    "isin": null
   },
   "jpmorgan": {
-   "eur": 289.5018,
+   "eur": 289.6423,
    "prev": 287.9753,
    "symbol": "JPM",
    "isin": null
   },
   "visa": {
-   "eur": 413.0315,
+   "eur": 412.8676,
    "prev": 410.8635,
    "symbol": "V",
    "isin": null
   },
   "cocacola": {
-   "eur": 87.6831,
+   "eur": 87.596,
    "prev": 87.3572,
    "symbol": "KO",
    "isin": null
   },
   "mcdonalds": {
-   "eur": 266.8758,
+   "eur": 266.5949,
    "prev": 265.8831,
    "symbol": "MCD",
    "isin": null
@@ -152,25 +152,25 @@
    "isin": null
   },
   "amd": {
-   "eur": 447.8835,
+   "eur": 447.3778,
    "prev": 445.4392,
    "symbol": "AMD",
    "isin": null
   },
   "broadcom": {
-   "eur": 370.664,
+   "eur": 370.6968,
    "prev": 364.2442,
    "symbol": "AVGO",
    "isin": null
   },
   "palantir": {
-   "eur": 194.4325,
+   "eur": 194.3341,
    "prev": 192.6859,
    "symbol": "PLTR",
    "isin": null
   },
   "comstock": {
-   "eur": 0.9412,
+   "eur": 0.9309,
    "prev": 0.9365,
    "symbol": "LODE",
    "isin": "US2057504092"
@@ -266,37 +266,37 @@
    "isin": null
   },
   "novo": {
-   "eur": 36.6464,
-   "prev": 36.5795,
+   "eur": 36.6493,
+   "prev": 36.5824,
    "symbol": "NOVO-B.CO",
    "isin": null
   },
   "bitcoin": {
-   "eur": 43917.72,
+   "eur": 43994.39,
    "prev": 44824.293,
    "symbol": "BTC-EUR",
    "isin": null
   },
   "ethereum": {
-   "eur": 1414.86,
+   "eur": 1416.67,
    "prev": 1443.3784,
    "symbol": "ETH-EUR",
    "isin": null
   },
   "xrp": {
-   "eur": 0.7191,
+   "eur": 0.7213,
    "prev": 0.7282,
    "symbol": "XRP-EUR",
    "isin": null
   },
   "solana": {
-   "eur": 55.44,
+   "eur": 55.51,
    "prev": 56.4411,
    "symbol": "SOL-EUR",
    "isin": null
   },
   "cardano": {
-   "eur": 0.1185,
+   "eur": 0.1184,
    "prev": 0.1217,
    "symbol": "ADA-EUR",
    "isin": null
