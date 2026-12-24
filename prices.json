@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:30:41+00:00",
+ "updated": "2026-12-24T11:25:15+00:00",
  "prices": {
   "sp500": {
    "eur": 742.7,
@@ -116,73 +116,73 @@
    "isin": null
   },
   "berkshire": {
-   "eur": 547.8383,
-   "prev": 546.6685,
+   "eur": 547.787,
+   "prev": 546.6174,
    "symbol": "BRK-B",
    "isin": null
   },
   "jpmorgan": {
-   "eur": 289.154,
-   "prev": 287.7597,
+   "eur": 289.127,
+   "prev": 287.7328,
    "symbol": "JPM",
    "isin": null
   },
   "visa": {
-   "eur": 412.4649,
-   "prev": 410.5559,
+   "eur": 412.4263,
+   "prev": 410.5175,
    "symbol": "V",
    "isin": null
   },
   "cocacola": {
-   "eur": 87.5819,
-   "prev": 87.2918,
+   "eur": 87.5737,
+   "prev": 87.2836,
    "symbol": "KO",
    "isin": null
   },
   "mcdonalds": {
-   "eur": 266.5544,
-   "prev": 265.6841,
+   "eur": 266.5294,
+   "prev": 265.6592,
    "symbol": "MCD",
    "isin": null
   },
   "netflix": {
-   "eur": 60.5933,
-   "prev": 59.1428,
+   "eur": 60.5876,
+   "prev": 59.1373,
    "symbol": "NFLX",
    "isin": null
   },
   "amd": {
-   "eur": 456.3167,
-   "prev": 445.1057,
+   "eur": 456.274,
+   "prev": 445.0641,
    "symbol": "AMD",
    "isin": null
   },
   "broadcom": {
-   "eur": 373.994,
-   "prev": 363.9716,
+   "eur": 373.959,
+   "prev": 363.9375,
    "symbol": "AVGO",
    "isin": null
   },
   "palantir": {
-   "eur": 194.4881,
-   "prev": 192.5416,
+   "eur": 194.4699,
+   "prev": 192.5236,
    "symbol": "PLTR",
    "isin": null
   },
   "comstock": {
-   "eur": 0.904,
-   "prev": 0.9358,
+   "eur": 0.9039,
+   "prev": 0.9357,
    "symbol": "LODE",
    "isin": "US2057504092"
   },
   "repsol": {
-   "eur": 27.96,
+   "eur": 27.99,
    "prev": 28.08,
    "symbol": "REP.MC",
    "isin": "ES0173516115"
   },
   "santander": {
-   "eur": 10.73,
+   "eur": 10.724,
    "prev": 10.634,
    "symbol": "SAN.MC",
    "isin": null
@@ -206,7 +206,7 @@
    "isin": null
   },
   "telefonica": {
-   "eur": 3.747,
+   "eur": 3.751,
    "prev": 3.755,
    "symbol": "TEF.MC",
    "isin": null
@@ -218,13 +218,13 @@
    "isin": null
   },
   "aena": {
-   "eur": 28.44,
+   "eur": 28.46,
    "prev": 28.34,
    "symbol": "AENA.MC",
    "isin": null
   },
   "asml": {
-   "eur": 1277.2,
+   "eur": 1276.8,
    "prev": 1262.2,
    "symbol": "ASML.AS",
    "isin": null
@@ -254,13 +254,13 @@
    "isin": null
   },
   "airbus": {
-   "eur": 210.85,
+   "eur": 210.6,
    "prev": 210.35,
    "symbol": "AIR.PA",
    "isin": null
   },
   "lvmh": {
-   "eur": 373.95,
+   "eur": 373.75,
    "prev": 372.3,
    "symbol": "MC.PA",
    "isin": null
@@ -272,37 +272,37 @@
    "isin": null
   },
   "bitcoin": {
-   "eur": 45199.49,
+   "eur": 45091.31,
    "prev": 44036.477,
    "symbol": "BTC-EUR",
    "isin": null
   },
   "ethereum": {
-   "eur": 1469.16,
+   "eur": 1461.74,
    "prev": 1427.9819,
    "symbol": "ETH-EUR",
    "isin": null
   },
   "xrp": {
-   "eur": 0.7381,
+   "eur": 0.7376,
    "prev": 0.7257,
    "symbol": "XRP-EUR",
    "isin": null
   },
   "solana": {
-   "eur": 56.59,
+   "eur": 56.6,
    "prev": 55.4169,
    "symbol": "SOL-EUR",
    "isin": null
   },
   "cardano": {
-   "eur": 0.1224,
+   "eur": 0.1221,
    "prev": 0.1193,
    "symbol": "ADA-EUR",
    "isin": null
   },
   "dogecoin": {
-   "eur": 0.0472,
+   "eur": 0.0468,
    "prev": 0.0466,
    "symbol": "DOGE-EUR",
    "isin": null
