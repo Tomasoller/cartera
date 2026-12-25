@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:00:39+00:00",
+ "updated": "2026-12-25T12:55:16+00:00",
  "prices": {
   "sp500": {
    "eur": 742.7,
@@ -272,37 +272,37 @@
    "isin": null
   },
   "bitcoin": {
-   "eur": 47069.37,
+   "eur": 47015.25,
    "prev": 45930.934,
    "symbol": "BTC-EUR",
    "isin": null
   },
   "ethereum": {
-   "eur": 1504.15,
+   "eur": 1502.99,
    "prev": 1456.6539,
    "symbol": "ETH-EUR",
    "isin": null
   },
   "xrp": {
-   "eur": 0.7762,
+   "eur": 0.7744,
    "prev": 0.7583,
    "symbol": "XRP-EUR",
    "isin": null
   },
   "solana": {
-   "eur": 58.32,
+   "eur": 58.23,
    "prev": 57.1962,
    "symbol": "SOL-EUR",
    "isin": null
   },
   "cardano": {
-   "eur": 0.1242,
+   "eur": 0.1238,
    "prev": 0.1225,
    "symbol": "ADA-EUR",
    "isin": null
   },
   "dogecoin": {
-   "eur": 0.0476,
+   "eur": 0.0478,
    "prev": 0.0469,
    "symbol": "DOGE-EUR",
    "isin": null
