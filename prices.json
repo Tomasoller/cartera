@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:56:42+00:00",
+ "updated": "2026-12-30T17:31:33+00:00",
  "prices": {
   "sp500": {
    "eur": 755.94,
@@ -116,61 +116,61 @@
    "isin": null
   },
   "berkshire": {
-   "eur": 557.6401,
+   "eur": 558.0079,
    "prev": 557.3288,
    "symbol": "BRK-B",
    "isin": null
   },
   "jpmorgan": {
-   "eur": 291.3507,
+   "eur": 291.2092,
    "prev": 293.5201,
    "symbol": "JPM",
    "isin": null
   },
   "visa": {
-   "eur": 420.2509,
+   "eur": 419.817,
    "prev": 421.5148,
    "symbol": "V",
    "isin": null
   },
   "cocacola": {
-   "eur": 88.936,
+   "eur": 88.8087,
    "prev": 89.3228,
    "symbol": "KO",
    "isin": null
   },
   "mcdonalds": {
-   "eur": 272.9485,
+   "eur": 272.8636,
    "prev": 273.6653,
    "symbol": "MCD",
    "isin": null
   },
   "netflix": {
-   "eur": 59.0455,
+   "eur": 59.1445,
    "prev": 59.451,
    "symbol": "NFLX",
    "isin": null
   },
   "amd": {
-   "eur": 450.0236,
+   "eur": 449.3445,
    "prev": 449.8679,
    "symbol": "AMD",
    "isin": null
   },
   "broadcom": {
-   "eur": 374.0096,
+   "eur": 373.1277,
    "prev": 375.382,
    "symbol": "AVGO",
    "isin": null
   },
   "palantir": {
-   "eur": 200.4339,
+   "eur": 200.5188,
    "prev": 196.6893,
    "symbol": "PLTR",
    "isin": null
   },
   "comstock": {
-   "eur": 0.8961,
+   "eur": 0.8979,
    "prev": 0.9149,
    "symbol": "LODE",
    "isin": "US2057504092"
@@ -266,31 +266,31 @@
    "isin": null
   },
   "novo": {
-   "eur": 37.8832,
-   "prev": 37.7294,
+   "eur": 37.8868,
+   "prev": 37.7329,
    "symbol": "NOVO-B.CO",
    "isin": null
   },
   "bitcoin": {
-   "eur": 45923.87,
+   "eur": 45869.94,
    "prev": 45197.574,
    "symbol": "BTC-EUR",
    "isin": null
   },
   "ethereum": {
-   "eur": 1482.02,
+   "eur": 1478.14,
    "prev": 1445.563,
    "symbol": "ETH-EUR",
    "isin": null
   },
   "xrp": {
-   "eur": 0.7048,
+   "eur": 0.7033,
    "prev": 0.7052,
    "symbol": "XRP-EUR",
    "isin": null
   },
   "solana": {
-   "eur": 56.19,
+   "eur": 56.03,
    "prev": 55.7784,
    "symbol": "SOL-EUR",
    "isin": null
