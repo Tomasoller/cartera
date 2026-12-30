@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:48:09+00:00",
+ "updated": "2026-12-30T21:26:54+00:00",
  "prices": {
   "sp500": {
    "eur": 755.94,
@@ -116,61 +116,61 @@
    "isin": null
   },
   "berkshire": {
-   "eur": 558.0228,
+   "eur": 557.8342,
    "prev": 557.3814,
    "symbol": "BRK-B",
    "isin": null
   },
   "jpmorgan": {
-   "eur": 291.1989,
+   "eur": 290.7462,
    "prev": 293.5478,
    "symbol": "JPM",
    "isin": null
   },
   "visa": {
-   "eur": 418.1728,
+   "eur": 417.9889,
    "prev": 421.5546,
    "symbol": "V",
    "isin": null
   },
   "cocacola": {
-   "eur": 88.8831,
+   "eur": 88.7746,
    "prev": 89.3312,
    "symbol": "KO",
    "isin": null
   },
   "mcdonalds": {
-   "eur": 272.3988,
+   "eur": 272.3517,
    "prev": 273.6912,
    "symbol": "MCD",
    "isin": null
   },
   "netflix": {
-   "eur": 58.8907,
+   "eur": 58.7492,
    "prev": 59.4567,
    "symbol": "NFLX",
    "isin": null
   },
   "amd": {
-   "eur": 446.9295,
+   "eur": 446.2315,
    "prev": 449.9104,
    "symbol": "AMD",
    "isin": null
   },
   "broadcom": {
-   "eur": 371.8659,
+   "eur": 371.3706,
    "prev": 375.4174,
    "symbol": "AVGO",
    "isin": null
   },
   "palantir": {
-   "eur": 200.6697,
+   "eur": 200.849,
    "prev": 196.7079,
    "symbol": "PLTR",
    "isin": null
   },
   "comstock": {
-   "eur": 0.8773,
+   "eur": 0.849,
    "prev": 0.915,
    "symbol": "LODE",
    "isin": "US2057504092"
@@ -272,37 +272,37 @@
    "isin": null
   },
   "bitcoin": {
-   "eur": 45524.85,
+   "eur": 45856.27,
    "prev": 45197.574,
    "symbol": "BTC-EUR",
    "isin": null
   },
   "ethereum": {
-   "eur": 1470.24,
+   "eur": 1472.63,
    "prev": 1445.563,
    "symbol": "ETH-EUR",
    "isin": null
   },
   "xrp": {
-   "eur": 0.6999,
+   "eur": 0.7017,
    "prev": 0.7052,
    "symbol": "XRP-EUR",
    "isin": null
   },
   "solana": {
-   "eur": 55.4,
+   "eur": 55.7,
    "prev": 55.7784,
    "symbol": "SOL-EUR",
    "isin": null
   },
   "cardano": {
-   "eur": 0.1156,
+   "eur": 0.116,
    "prev": 0.1153,
    "symbol": "ADA-EUR",
    "isin": null
   },
   "dogecoin": {
-   "eur": 0.0432,
+   "eur": 0.0431,
    "prev": 0.0435,
    "symbol": "DOGE-EUR",
    "isin": null
